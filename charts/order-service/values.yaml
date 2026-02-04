@@ -1,0 +1,22 @@
+replicaCount: 1
+
+image:
+  repository: order-service
+  tag: latest
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 8100
+
+env:
+  DATABASE_URL: "postgresql+asyncpg://postgres:postgres@orders-postgres-postgresql.orders.svc.cluster.local:5432/orders_db"
+  REDIS_URL: "redis://orders-redis-master.orders.svc.cluster.local:6379/0"
+  TEAM1_USER_API: "http://team1-user-service.orders.svc.cluster.local:8000"
+  SERVICE_NAME: "order-service"
+  ENVIRONMENT: "kubernetes"
+  TRACE_HEADER_NAME: "X-Request-ID"
+  LOG_LEVEL: "INFO"
+  SLOW_REQUEST_THRESHOLD_MS: "750"
+
+resources: {}

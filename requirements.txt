@@ -1,0 +1,10 @@
+fastapi[all]
+uvicorn[standard]
+SQLAlchemy
+asyncpg
+redis
+alembic
+pydantic
+httpx
+python-dotenv
+prometheus-client

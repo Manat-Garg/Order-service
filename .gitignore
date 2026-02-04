@@ -1,0 +1,34 @@
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Logs / temp
+*.log
+temp.txt
+
+# Terraform (NEVER commit state)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.backup
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl
+
+# Secrets
+.env
+*.pem
+*.key
+*.pfx
+*.crt
+*.jks
